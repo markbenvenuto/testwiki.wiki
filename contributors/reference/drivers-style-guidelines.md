@@ -1,0 +1,11 @@
+Drivers Coding Style and Guidelines
+===================================
+
+When contributing to a driver project, follow the driver specific guidelines as well as the /contributors/core/style-guidelines
+
+Driver Specific Guidelines
+--------------------------
+
+Each driver has its own style rules. These rules typically follow the language-standard for the driver language. For example, changes to the Python driver should be PEP8 & Pylint compliant.
+
+For more information, see the CONTRIBUTING file for each driver.
