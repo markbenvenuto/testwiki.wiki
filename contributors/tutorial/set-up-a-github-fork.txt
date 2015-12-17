@@ -15,7 +15,49 @@ To contribute to a MongoDB project, you should create a fork of the
 project repository or repo. To fork a repository and set up a branch to
 work on:
 
-.. include:: /includes/steps/set-up-a-fork.rst
+   Step 1: Fork the repository.
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Go to the url of the repository you want to fork and fork the repo.
+
+.. image:: /figures/github-fork-repo.png
+   :width: 700 px
+   :align: center
+   :alt: Fork your own copy of the repo by clicking the Fork link.
+
+   Step 2: Grab the clone url.
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Go to your fork and grab the clone url.
+
+.. image:: /figures/github-clone-url.png
+   :width: 700 px
+   :align: center
+
+   Step 3: Clone your fork to your local machine.
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   On your local machine, issue the following command, using the clone
+   url from the previous step:
+
+
+   .. code-block:: sh
+
+      git clone <clone url>
+
+
+   Step 4: Create and checkout a new branch.
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Create a branch on your local machine. It
+   is good practice to name the branch after the ticket you are working
+   on; for example ``python-555`` or ``server-11321``.
+
+
+   .. code-block:: sh
+
+      git checkout -b <branch name>
+
 
 Now that you're set up with git, it's time to begin making your changes.
 
