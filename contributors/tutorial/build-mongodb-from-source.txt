@@ -7,7 +7,7 @@ Build MongoDB From Source
 As you make changes, you will need to build the server and
 `run the appropriate test suites <testing-the-mongodb-server>`.
 
-.. versionchanged:: 3.0.0
+.. note::
 
    As of MongoDB 3.0, the MongoDB tools, except for ``mongosniff`` and
    ``mongoperf``, are now written in Go and have their own build
@@ -42,8 +42,6 @@ it using your preferred package manager.
 
 .. note::
 
-   .. versionchanged:: 3.0.0
-
       MongoDB uses a customized built-in version of ``tcmalloc`` to
       achieve significant performance gains. Building with
       ``--use-system-tcmalloc`` produces binaries that lack these
@@ -55,8 +53,6 @@ Other basic requirements, independent of system, are to install `Git
 
 Compiler Requirements
 ~~~~~~~~~~~~~~~~~~~~~
-
-.. versionchanged:: 3.0.0
 
 To build MongoDB you must use one of the following minimum compiler
 versions:

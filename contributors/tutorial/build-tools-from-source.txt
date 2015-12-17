@@ -4,8 +4,6 @@
 Build MongoDB Tools From Source
 ===============================
 
-.. versionchanged:: 3.0.0
-
 The MongoDB tools provide import, export, and diagnostic capabilities.
 
 As of MongoDB 3.0, MongoDB tools, except for ``mongosniff`` and
