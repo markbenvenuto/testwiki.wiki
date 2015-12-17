@@ -1,7 +1,7 @@
 Build MongoDB From Source
 =========================
 
-As you make changes, you will need to build the server and [run the appropriate test suites](testing-the-mongodb-server).
+As you make changes, you will need to build the server and [run the appropriate test suites](Testing-The-Mongodb-Server).
 
 > **note**
 >
