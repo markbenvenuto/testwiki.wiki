@@ -50,7 +50,7 @@ general-purpose tests.
 Test Using ``mongo`` Shell
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Execute the JavaScript tests using the :program:`mongo` shell, as in:
+Execute the JavaScript tests using the `mongo` shell, as in:
 
 .. code-block:: sh
 
@@ -61,7 +61,7 @@ Different tests assume different environments. For instance, some tests
 may require authentication and access control; others may require SSL
 encrypted connections.
 
-The :program:`mongo` shell has helpers to spawn new processes. For
+The `mongo` shell has helpers to spawn new processes. For
 example, certain JavaScript tests set up a sharded and/or replicated
 environment or run other MongoDB binaries. For details, see
 :ref:`writing-tests-for-server-code`.
@@ -88,10 +88,10 @@ With :file:`resmoke.py`, you can run a subset of the tests in
 :file:`jstests/`.
 
 For most test suites, :file:`resmoke.py` starts up an instance of
-:program:`mongod`, runs the tests, and then shuts down the
-:program:`mongod`. You can run :file:`resmoke.py` while running other
-instances of :program:`mongod` on the same machine; :file:`resmoke.py`
-will use ports in a configurable range for any :program:`mongod` instances it
+`mongod`, runs the tests, and then shuts down the
+`mongod`. You can run :file:`resmoke.py` while running other
+instances of `mongod` on the same machine; :file:`resmoke.py`
+will use ports in a configurable range for any `mongod` instances it
 starts and provide them with their own data directories.
 
 .. note::
@@ -101,17 +101,17 @@ starts and provide them with their own data directories.
      configurable via the ``--basePort`` option to :file:`resmoke.py`
 
    - By default, :file:`resmoke.py` will use a subdirectory of
-     :file:`/data/db` for the dbpath of any :program:`mongod` processes
+     :file:`/data/db` for the dbpath of any `mongod` processes
      it starts; this may interfere with other MongoDB instances you are
      running. To change the directory in which :file:`resmoke.py` will
      create databases, use ``--dbpathPrefix=/some/other/path``.
 
 You must run :file:`resmoke.py` from the top-level directory of a
 MongoDB source repository. At minimum, this directory must contain the
-:program:`mongo` and :program:`mongod` binaries. For certain tests, you
+`mongo` and `mongod` binaries. For certain tests, you
 will also need to build the tools (see
 :doc:`/contributors/tutorial/build-tools-from-source`) and the
-:program:`mongos` binary, and put them in this directory as well.
+`mongos` binary, and put them in this directory as well.
 
 To run :file:`resmoke.py`, you need a recent version of `PyMongo
 <http://api.mongodb.org/python/current/installation.html>`_ and `PyYaml
@@ -169,7 +169,7 @@ option:
 
     Although running the tests in parallel can, in some cases,
     significantly decrease execution time, use with caution. When
-    :file:`resmoke.py` needs to start a :program:`mongod` or any other
+    :file:`resmoke.py` needs to start a `mongod` or any other
     MongoDB deployment, it will set up one per job, which can be
     resource intensive.
 

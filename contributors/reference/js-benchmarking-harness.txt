@@ -62,17 +62,17 @@ Options
 
 .. option:: host
 
-   The hostname of the machine :program:`mongod` is running on
+   The hostname of the machine `mongod` is running on
    (defaults to localhost).
 
 .. option:: username
 
-   The username to use when authenticating to :program:`mongod` (only
+   The username to use when authenticating to `mongod` (only
    use if running with ``auth``).
 
 .. option:: password
 
-   The password to use when authenticating to :program:`mongod` (only
+   The password to use when authenticating to `mongod` (only
    use if running with ``auth``).
 
 .. option:: db

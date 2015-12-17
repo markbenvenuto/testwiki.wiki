@@ -79,7 +79,7 @@ retrieve data from MongoDB. It has six main responsibilities:
    primary or a secondary.
 
    In the case of a sharded cluster, the driver talks to one or
-   multiple :program:`mongos` routers and handles load balancing.
+   multiple `mongos` routers and handles load balancing.
 
 How is a Driver Different from an ODM?
 --------------------------------------

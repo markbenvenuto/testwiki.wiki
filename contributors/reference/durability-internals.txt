@@ -22,13 +22,13 @@ Running
 -------
 
 Journaling is on by default. Run with ``--nojournal`` to disable
-journaling/durable storage. Both :program:`mongod` and ``dbtest`` support
+journaling/durable storage. Both `mongod` and ``dbtest`` support
 this option.
 
 Declaring Write Intent
 ----------------------
 
-When writing :program:`mongod` kernel code, one must now declare an
+When writing `mongod` kernel code, one must now declare an
 intention to write. Declaration of the intent occurs before the actual
 write. See :file:`db/dur.h`. The actual write must occur before
 releasing the write lock.

@@ -150,7 +150,7 @@ General JS Test Tips
 ~~~~~~~~~~~~~~~~~~~~
 
 - Do **not** use ``db`` as a variable name in JS tests. The
-  :program:`mongo` shell defines a ``db`` object, and conflicts with
+  `mongo` shell defines a ``db`` object, and conflicts with
   your variable can be hard to diagnose.
 
 - Do **not** introduce non-deterministic behavior into a test. We
@@ -181,7 +181,7 @@ tips to make satisfying this constraint easier:
 
      db.currentOp( { ns: "test.mytest" } )
 
-- If possible, try to avoid things that are global to :program:`mongod`
+- If possible, try to avoid things that are global to `mongod`
   or the database (oplog, profiling, fsync)
 
 If the test cannot be run in parallel, add it to the blacklist in
@@ -242,8 +242,8 @@ as JavaScript exceptions.
 Spawning New Instances Inside a JS Test
 ---------------------------------------
 
-The :program:`mongo` shell provides the following three utilities for
-spawning :program:`mongod` standalone instances, replica sets, and
+The `mongo` shell provides the following three utilities for
+spawning `mongod` standalone instances, replica sets, and
 sharded clusters:
 
 - `MongoRunner <https://github.com/mongodb/mongo/blob/master/src/mongo/shell/servers.js>`_,
@@ -253,9 +253,9 @@ sharded clusters:
 
 These tools spawn processes that run in the background of your
 JavaScript test but will block your test script until the
-:program:`mongod` instance (or replica set, or sharded cluster) is
+`mongod` instance (or replica set, or sharded cluster) is
 ready to accept connections. You may then connect to a
-:program:`mongos` or a :program:`mongod` from your script.
+`mongos` or a `mongod` from your script.
 
 These tools obviate any need to manually start and stop potentially
 complicated setups before running tests. These utilities also make
