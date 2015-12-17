@@ -12,9 +12,6 @@ open-source and open to your contributions.
 MongoDB projects are available on GitHub. The get the latest source
 from Github, follow the links to the projects.
 
-.. list-table::
-   :header-rows: 1
-
    * - Links to Project on GitHub
 
      - Project Documentation
