@@ -16,7 +16,7 @@ dependencies, clone the `mongo-tools
 the tools.
 
 To build ``mongosniff`` and ``mongoperf``, see
-:doc:`/contributors/tutorial/build-mongodb-from-source`.
+`/contributors/tutorial/build-mongodb-from-source`.
 
 .. _building-tools-dependencies:
 

@@ -110,7 +110,7 @@ You must run `resmoke.py` from the top-level directory of a
 MongoDB source repository. At minimum, this directory must contain the
 `mongo` and `mongod` binaries. For certain tests, you
 will also need to build the tools (see
-:doc:`/contributors/tutorial/build-tools-from-source`) and the
+`/contributors/tutorial/build-tools-from-source`) and the
 `mongos` binary, and put them in this directory as well.
 
 To run `resmoke.py`, you need a recent version of `PyMongo
