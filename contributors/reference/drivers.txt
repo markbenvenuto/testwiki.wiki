@@ -34,4 +34,4 @@ project.
    * - `Hadoop Connector JIRA Project <https://jira.mongodb.org/browse/HADOOP>`_
 
 Before choosing a ticket to work on, review the
-:ref:`choose-a-jira-ticket` for guidelines in choosing a ticket.
+`choose-a-jira-ticket` for guidelines in choosing a ticket.

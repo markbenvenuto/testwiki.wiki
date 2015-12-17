@@ -115,7 +115,7 @@ sharded cluster in the respective directories.
 If your tests do not fall into one of these categories, one of the
 other subdirectories may be more appropriate for your tests.
 
-In the process of :ref:`testing-the-mongodb-server`, you may have
+In the process of `testing-the-mongodb-server`, you may have
 looked at the list of ``Smoke.py`` suites. These suites correspond to
 the core tests being run with a number of different backend db
 configurations. For example, with authorization, with a small oplog,

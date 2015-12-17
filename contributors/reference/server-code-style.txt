@@ -20,7 +20,7 @@ Basics
   automatically (``core.autocrlf``)
 
 - Starting with MongoDB 3.2 code, all code changes must be formatted by Clang-Format 3.6.0 before they
-  are checked in. See :ref:`clang-format-label` for more information.
+  are checked in. See `clang-format-label` for more information.
 
 - All new files added to the MongoDB code base should use the following copyright notice
   and AGPL license language, substituting the current year as appropriate:
@@ -69,7 +69,7 @@ Use ProperCase for names of classes and structs. Use camelCase for instances of 
 Comments
 --------
 
-Refer to :ref:`getting-started-coding-style-guidelines` for basic guidelines. Otherwise, default to
+Refer to `getting-started-coding-style-guidelines` for basic guidelines. Otherwise, default to
 `<http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments>`_ for placement of comments.
 
 Inlines
@@ -121,7 +121,7 @@ See :file:`util/mongoutils/str.h` and :file:`bson/stringdata.h`
 
   and not ``strlen(str) == 0``.
 
-See :ref:`server-string-manipulation`.
+See `server-string-manipulation`.
 
 Brackets
 --------
@@ -184,7 +184,7 @@ Namespaces
 Assertions
 ----------
 
-See :ref:`Kernel exception architecture <server-exception-architecture>`
+See `Kernel exception architecture <server-exception-architecture>`
 
 Return Early
 ------------

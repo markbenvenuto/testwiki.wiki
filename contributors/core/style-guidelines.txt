@@ -28,7 +28,7 @@ Rules of Thumb for Contributing Code
 
   Readability helps the project maintainers and other contributors
   understand your code. This includes commenting your code. See
-  :ref:`guidelines-comments`.
+  `guidelines-comments`.
   
 - Maintain backwards compatibility.
 

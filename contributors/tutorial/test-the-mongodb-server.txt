@@ -28,7 +28,7 @@ When changing a component of the codebase, you will likely want to run
 a combination of the C++ and JavaScript tests.
 
 For more information on writing your own tests, refer to
-:ref:`writing-tests-for-server-code`.
+`writing-tests-for-server-code`.
 
 We suggest that you test your changes on whatever operating systems you
 have access to, as we will test your patch on multiple systems before
@@ -64,7 +64,7 @@ encrypted connections.
 The `mongo` shell has helpers to spawn new processes. For
 example, certain JavaScript tests set up a sharded and/or replicated
 environment or run other MongoDB binaries. For details, see
-:ref:`writing-tests-for-server-code`.
+`writing-tests-for-server-code`.
 
 During development, you may wish to run a small selection of tests
 instead of the full suite. Often, the names of the test files can help

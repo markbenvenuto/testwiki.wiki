@@ -5,14 +5,14 @@ Build MongoDB From Source
 =========================
 
 As you make changes, you will need to build the server and
-:ref:`run the appropriate test suites <testing-the-mongodb-server>`.
+`run the appropriate test suites <testing-the-mongodb-server>`.
 
 .. versionchanged:: 3.0.0
 
    As of MongoDB 3.0, the MongoDB tools, except for ``mongosniff`` and
    ``mongoperf``, are now written in Go and have their own build
    process. For these tools written in Go, you must build them
-   separately from the server. See :ref:`building-tools-from-source`
+   separately from the server. See `building-tools-from-source`
    for build instructions.
 
 Though the exact dependencies and semantics differ by operating system,
@@ -213,9 +213,9 @@ The following table lists some SCons aliases that are helpful with testing:
    * - unittests
      
      - Builds the unit tests. The preferred way to run the unit tests
-       is either with :ref:`resmoke.py <test-using-resmoke>` or by
+       is either with `resmoke.py <test-using-resmoke>` or by
        running the unit test executables. For examples, see
-       :ref:`run-unit-tests`.
+       `run-unit-tests`.
 
 Windows Specific Instructions
 -----------------------------
