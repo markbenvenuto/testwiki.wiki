@@ -1,6 +1,3 @@
-Write Tests for Server Code
-===========================
-
 Before, during, or after making your changes to the codebase, you should spend some time considering how to test your code to ensure correct behavior; you must test your code to ensure correct behavior.
 
 Sometimes, existing tests will cover everything you need to test, but sometimes you will need to write new tests.

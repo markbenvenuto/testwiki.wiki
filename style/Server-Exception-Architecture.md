@@ -1,6 +1,3 @@
-Server Exception Architecture
-=============================
-
 MongoDB code uses the following types of assertions that are available for use:
 
 -   `uassert`  

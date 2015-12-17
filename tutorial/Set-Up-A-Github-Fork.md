@@ -1,6 +1,3 @@
-Github 101: Set Up a Fork
-=========================
-
 MongoDB projects are available on [GitHub](https://github.com). For a list of the MongoDB supported projects on GitHub, see /contributors/tutorial/choose-a-project.
 
 If you are not familiar with the git version control system, see [](http://git-scm.com/book/en/Getting-Started)

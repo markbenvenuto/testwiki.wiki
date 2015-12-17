@@ -1,6 +1,3 @@
-Build MongoDB Tools From Source
-===============================
-
 The MongoDB tools provide import, export, and diagnostic capabilities.
 
 As of MongoDB 3.0, MongoDB tools, except for `mongosniff` and `mongoperf`, are written in Go. In order to build and contribute to them, you will need to ensure you have installed the requisite dependencies, clone the [mongo-tools](https://github.com/mongodb/mongo-tools) git repository, and build the tools.

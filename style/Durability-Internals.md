@@ -1,6 +1,3 @@
-Durability Internals
-====================
-
 > **warning**
 >
 > The main durability page (not the internals page) is the Journaling &lt;/administration/journaling/&gt; page.

@@ -1,6 +1,3 @@
-MongoDB Coding Style and General Guidelines
-===========================================
-
 This page presents some coding style and general guidelines that you should strive to follow when contributing code.
 
 Consistency

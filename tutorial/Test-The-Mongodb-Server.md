@@ -1,6 +1,3 @@
-Test the MongoDB Server
-=======================
-
 As you work, you should periodically run the existing test suites to ensure that you have not unintentionally broken anything. If you intend to make a change that will break an existing test, update the test appropriately.
 
 We have three main "categories" of tests [1]:

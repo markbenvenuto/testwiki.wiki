@@ -1,6 +1,3 @@
-Server Code Style
-=================
-
 Basics
 ------
 

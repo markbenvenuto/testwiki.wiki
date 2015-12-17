@@ -1,6 +1,3 @@
-Choose a Project
-================
-
 MongoDB, Inc. officially supports the following projects: the core MongoDB database (commonly referred to as the server or the kernel), ten drivers, and a MongoDB-Hadoop connector. These projects are open-source and open to your contributions.
 
 MongoDB projects are available on GitHub. The get the latest source from Github, follow the links to the projects.

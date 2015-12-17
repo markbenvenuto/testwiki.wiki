@@ -1,6 +1,3 @@
-Server Design Guidelines
-========================
-
 Class Design Guidelines
 -----------------------
 

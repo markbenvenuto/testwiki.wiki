@@ -1,6 +1,3 @@
-Choose A JIRA Ticket
-====================
-
 JIRA is the system we use to track feature requests, bug reports and other requested work. Each project has an associated JIRA project:
 
 -   [MongoDB Server JIRA Project](https://jira.mongodb.org/browse/SERVER)

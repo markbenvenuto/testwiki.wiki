@@ -1,6 +1,3 @@
-JS Benchmarking Harness
-=======================
-
 This `benchRun` command is designed as a QA baseline performance measurement tool; it is *not* designed to be a "benchmark".
 
 ``` sourceCode

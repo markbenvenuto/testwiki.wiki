@@ -1,6 +1,3 @@
-Github 102: Submit a Pull Request
-=================================
-
 This tutorial outlines the steps to submit a pull request. You should have a basic familiarity with the concepts discussed in github-101-setting-up-a-fork.
 
 Only submit a pull request after you have finished programming and testing your proposed additions to the codebase.

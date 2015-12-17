@@ -1,6 +1,3 @@
-Server String Manipulation
-==========================
-
 For string manipulation, use the util/mongoutils/str.h library.
 
 `str.h`

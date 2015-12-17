@@ -1,6 +1,3 @@
-Submit a Bug Report
-===================
-
 If you find a bug in MongoDB or one of the related projects, you should submit a report to that project's [JIRA](https://jira.mongodb.org) issue tracker.
 
 Your first step should be to search the existing set of open tickets for a similar report. If you find that someone else has already reported your problem, then you can upvote that report to increase its visibility.

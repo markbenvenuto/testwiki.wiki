@@ -1,6 +1,3 @@
-Parsing Stack Traces
-====================
-
 `addr2line`
 -----------
 

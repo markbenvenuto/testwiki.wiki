@@ -1,6 +1,3 @@
-Server Logging Rules
-====================
-
 Basic Rules
 -----------
 

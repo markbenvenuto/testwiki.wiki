@@ -1,6 +1,3 @@
-Official MongoDB Drivers
-========================
-
 MongoDB, Inc. officially supports the following driver projects.These projects are open-source and open to your contributions.
 
 |Links to Project on Github | Project Documentation|
