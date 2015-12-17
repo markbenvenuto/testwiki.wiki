@@ -221,7 +221,7 @@ Windows Specific Instructions
 -----------------------------
 
 Install Git from http://git-scm.com. When you install git, choose
-:guiLabel:`Checkout Windows-style commit Unix-style line endings`. This
+`Checkout Windows-style commit Unix-style line endings`. This
 will set the git option ``core.autocrlf`` to ``true``. To verify the
 setting after installation, run the following command.
 
