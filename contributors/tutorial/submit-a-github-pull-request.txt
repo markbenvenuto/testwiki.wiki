@@ -180,7 +180,7 @@ Submit a Pull Request
    ``````````````````````````````
 
    Go to the your forked repository on the GitHub site. Near the top of the page, click the
-   :guilabel:`pull request` button.
+   `pull request` button.
 
 
 .. TODO add screenshot
