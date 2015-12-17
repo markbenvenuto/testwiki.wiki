@@ -7,7 +7,7 @@ Durability Internals
 .. warning::
 
    The main durability page (not the internals page) is the
-   :manual:`Journaling </administration/journaling/>` page.
+   `Journaling </administration/journaling/>` page.
 
 Files
 -----
