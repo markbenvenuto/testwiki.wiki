@@ -10,7 +10,7 @@ issue tracker.
 
 Your first step should be to search the existing set of open tickets
 for a similar report. If you find that someone else has already
-reported your problem, then you can :guilabel:`upvote` that report to
+reported your problem, then you can `upvote` that report to
 increase its visibility.
 
 If there is no existing report, submit a report following these steps:
@@ -20,8 +20,8 @@ If there is no existing report, submit a report following these steps:
 
 #. `Go to the Create Issue screen and select the relevant project. <https://jira.mongodb.org/secure/CreateIssue.jspa>`_
 
-#. Fill in the fields of :guilabel:`Summary`, :guilabel:`Description`,
-   :guilabel:`Steps To Reproduce`, and :guilabel:`Affects Version` to the
+#. Fill in the fields of `Summary`, `Description`,
+   `Steps To Reproduce`, and `Affects Version` to the
    best you can. If the bug corresponds to a crash, attach the stack trace
    from the logs.
 

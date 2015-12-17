@@ -37,7 +37,7 @@ To find the correct binary for a specific log you need to:
 
 You can also get the debugsymbols archive for official builds through
 the `Downloads <http://www.mongodb.org/downloads>`_ page. In the
-:guilabel:`Archived Releases` section, click on the appropriate
+`Archived Releases` section, click on the appropriate
 platform link to view the available archives. Select the appropriate
 debug symbols archive.
 
