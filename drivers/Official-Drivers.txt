@@ -5,9 +5,6 @@ Official MongoDB Drivers
 MongoDB, Inc. officially supports the following driver projects.These
 projects are open-source and open to your contributions.
 
-.. list-table::
-   :header-rows: 1
-
    * - Links to Project on Github
      - Project Documentation
 
@@ -52,9 +49,6 @@ JIRA Projects for MongoDB Drivers
 JIRA is the system we use to track feature requests, bug reports, and
 other requested work. Each driver project has an associated JIRA
 project.
-
-.. list-table::
-   :header-rows: 0
 
    * - `C Driver JIRA Project <https://jira.mongodb.org/browse/CDRIVER>`_
    * - `C++ Driver JIRA Project <https://jira.mongodb.org/browse/CXX>`_
