@@ -58,55 +58,55 @@ Dynamic Values
 Options
 ~~~~~~~
 
-.. option:: host
+*  host
 
    The hostname of the machine `mongod` is running on
    (defaults to localhost).
 
-.. option:: username
+*  username
 
    The username to use when authenticating to `mongod` (only
    use if running with ``auth``).
 
-.. option:: password
+*  password
 
    The password to use when authenticating to `mongod` (only
    use if running with ``auth``).
 
-.. option:: db
+*  db
 
    The database to authenticate to (only necessary if running with
    ``auth``).
 
-.. option:: ops 
+*  ops 
 
    A list of objects describing the operations to run (documented below).
 
-.. option:: parallel
+*  parallel
 
    The number of threads to run (defaults to single thread).
 
-.. option:: seconds
+*  seconds
 
    The amount of time to run the tests for (defaults to one second).
 
-.. option:: hideResults
+*  hideResults
 
    Prevents results from each operation executed from being logged.
    Default value is ``true``. Overridden by setting ``showResult`` on a
    specific operation. 
 
-.. option:: handleErrors
+*  handleErrors
 
    Prevents a thread from stopping on error. Default value is ``false``.
    Overridden by setting ``handleError`` on a specific operation.
 
-.. option:: hideErrors
+*  hideErrors
 
    Prevents errors from being logged. Default value is ``false``. 
    Overridden by setting ``showError`` for a specific operation.
 
-.. option:: throwGLE
+*  throwGLE
 
    Causes ``benchRun`` to actually throw an exception on errors in
    updates/inserts/deletes rather than handling them. Default value is
@@ -116,84 +116,84 @@ Options
 Operation Options
 ~~~~~~~~~~~~~~~~~
 
-.. option:: ns
+*  ns
 
    The namespace of the collection you are running the operation on,
    should be of the form ``"db.collection"``.
 
-.. option:: op
+*  op
    
    The type of operation can be ``"findOne"``, ``"find"``, ``"insert"``,
    ``"update"``, ``"remove"``, ``"createIndex"``, ``"dropIndex"`` or
    ``"command"``.
 
-.. option:: query
+*  query
 
    The query object to use when querying or updating documents.
 
-.. option:: update
+*  update
 
    The update object (same as 2nd argument of ``update()`` function).
 
-.. option:: doc
+*  doc
 
    The document to insert into the database (only for insert and
    remove).
 
-.. option:: safe
+*  safe
 
    ``boolean`` specifies whether to use safe writes (only for update and
    insert).
 
-.. option:: delay
+*  delay
 
    ``integer`` specifies the time to wait between executing the 
    operation.
 
-.. option:: skip
+*  skip
 
    Only applies to find operations. ``integer`` specifies the number of
    documents to skip in a query.
 
-.. option:: limit
+*  limit
 
    Only applies to find operations. ``integer`` specifies the number 
    of elements a query should return. 
 
-.. option:: batchSize
+*  batchSize
 
    Only applies to find operations. ``integer`` specifies the number of
    elements the returned cursor should cache.
 
-.. option:: filter
+*  filter
 
    Only applies to find operations. Document specifies which fields 
    should be returned. 
 
-.. option:: expected
+*  expected
 
    Only applies to find operations. ``integer`` specifies the expected 
    number of elements returned. If the count is not as expected the 
    operation will throw an error. Turning on the ``handleErrors`` option
    allows ``benchRun`` to continue if the count was not as expected.
 
-.. option:: multi
+*  multi
     
     ``boolean`` specifies whether or not the update or delete should 
     apply to multiple documents. Default value is ``false``.
 
-.. option:: upsert
+*  upsert
 
     ``boolean`` specifies whether or not an update operation should 
     be run as an upsert. Default value is ``false``.
 
-.. option:: key
+*  key
 
     Only works for and is required by the ``createIndex`` and 
     ``dropIndex`` operations. The definition for the index to create or 
     drop. 
 
-.. option:: showResult
+*  showResult
 
    ``boolean`` specifies whether to log the result of each call 
    of the operation.
