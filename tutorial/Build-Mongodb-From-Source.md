@@ -112,7 +112,7 @@ lint|  Runs the code linter
 msi|  Builds the Windows MSI installer.
 core|  Builds mongod, mongos, and the mongo shell.
 install|  Installs to the directory used with the `--prefix` option, or to `/usr/local` if no `--prefix` was specified.
-unittests|  Builds the unit tests. The preferred way to run the unit tests is either with resmoke.py &lt;test-using-resmoke&gt; or by running the unit test executables. For examples, see run-unit-tests.
+unittests|  Builds the unit tests. The preferred way to run the unit tests is either with resmoke.py or by running the unit test executables. For examples, see run-unit-tests.
 
 Windows Specific Instructions
 -----------------------------
