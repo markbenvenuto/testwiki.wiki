@@ -19,7 +19,7 @@ Windows users who wish to install the tools with support for SSL or SASL must al
 Setup
 -----
 
-1.  Clone the [mongo-tools repository](https://github.com/mongodb/mongo-tools). If you wish to push your changes to the core project, you may wish to [fork the repository](github-101-setting-up-a-fork) and clone your fork instead.
+1.  Clone the [mongo-tools repository](https://github.com/mongodb/mongo-tools). If you wish to push your changes to the core project, you may wish to [fork the repository](Set-Up-A-Github-Fork) and clone your fork instead.
 2.  Set your `GOPATH` to include the vendored dependencies by running the `set_gopath.sh` or `set_gopath.bat` helper script from the root of the `mongo-tools` repository:
 
     ``` sourceCode
@@ -81,7 +81,7 @@ You build the tools on Windows in much the same way as Linux/Unix users, using `
     for /f "delims=" %g in ('git rev-parse HEAD') do go build -ldflags "-X github.com/mongodb/mongo-tools/common/options.Gitspec %g" -o .\bin\mongoimport.exe .\mongoimport\main\mongoimport.go
     ```
 
-If you have installed gcc &lt;building-tools-dependencies&gt;, you can also use the `-tags` flag to tell `go build` to build the tools with support for SSL and/or SASL:
+If you have installed gcc, you can also use the `-tags` flag to tell `go build` to build the tools with support for SSL and/or SASL:
 
 ``` sourceCode
 go build -o .\bin\mongoimport.exe -tags ssl .\mongoimport\main\mongoimport.go

@@ -48,13 +48,10 @@ SERVER-Specific JIRA FAQs
 -------------------------
 
 -   What do the JIRA ticket Fix version numbers mean?  
-    A server roadmap/master plan
-    &lt;https://jira.mongodb.org/browse/SERVER\#selectedTab=com.atlassian.j
-    ira.plugin.system.project%3Aroadmap-panel&gt;\_ covers all the tickets that have undergone comprehensive review.
 
     We break down specific versions into subcategories. Ordered from most to least pressing, these are:
 
-    1.  &lt;Version&gt; Desired (for whichever is due out next, e.g. 2.7.)
+    1.  &lt;Version&gt; Desired (for whichever is due out next, e.g. 3.3.)
     2.  Planning Bucket A
     3.  Planning Bucket B
     4.  Planning Bucket C
