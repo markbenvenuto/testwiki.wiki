@@ -105,7 +105,7 @@ The following table lists some SCons aliases that are helpful with testing:
 
 
 Alias|  Effect
---|--
+----|----
 all|  Builds everything (core and all tests)
 dbtest|  Builds the `dbtest` program.
 lint|  Runs the code linter
