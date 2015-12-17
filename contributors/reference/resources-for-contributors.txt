@@ -26,12 +26,6 @@ If you find a bug in MongoDB or related projects, you can submit a JIRA
 ticket to report the bug. See
 `/contributors/tutorial/submit-bug-reports` for details.
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-
-   /contributors/tutorial/submit-bug-reports
-
 .. _`MongoDB-user`: https://groups.google.com/forum/#!forum/mongodb-user
 
 .. _`MongoDB-dev`: https://groups.google.com/forum/#!forum/mongodb-dev
