@@ -19,7 +19,7 @@ Windows users who wish to install the tools with support for SSL or SASL must al
 Setup
 -----
 
-1.  Clone the [mongo-tools repository](https://github.com/mongodb/mongo-tools). If you wish to push your changes to the core project, you may wish to [fork the repository](tutorial/github-101-setting-up-a-fork) and clone your fork instead.
+1.  Clone the [mongo-tools repository](https://github.com/mongodb/mongo-tools). If you wish to push your changes to the core project, you may wish to [fork the repository](github-101-setting-up-a-fork) and clone your fork instead.
 2.  Set your `GOPATH` to include the vendored dependencies by running the `set_gopath.sh` or `set_gopath.bat` helper script from the root of the `mongo-tools` repository:
 
     ``` sourceCode
