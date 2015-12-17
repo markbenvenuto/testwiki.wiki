@@ -130,10 +130,6 @@ tests assumptions and invariants. These are mainly defined in `src/mongo/shell/a
 <https://github.com/mongodb/mongo/blob/master/src/mongo/shell/assert.js>`_, though they can
 be found elsewhere in the repository as well. Some examples of assertions and their usage:
 
-.. list-table::
-   :widths: 20 40
-   :header-rows: 1
-
    * - Assertion
      - Usage
    * - ``assert(expression, message)``

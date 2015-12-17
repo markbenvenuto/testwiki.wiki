@@ -67,6 +67,12 @@ In the process of testing-the-mongodb-server, you may have looked at the list of
 
 When writing your JavaScript tests, use assertions to validate your tests assumptions and invariants. These are mainly defined in [src/mongo/shell/assert.js](https://github.com/mongodb/mongo/blob/master/src/mongo/shell/assert.js), though they can be found elsewhere in the repository as well. Some examples of assertions and their usage:
 
+Assertion|Usage
+---|---
+`assert(expression, message)`|Asserts that expression evaluates to a true-like value. If not, prints a stack trace and message.
+`assert.eq(a, b, message)`|Asserts that two values are equal (tested with == and friendlyEqual)
+`assert.contains(item, object, message)`|  Asserts that item is a value in the Object (or Array).
+
 Use the `message` argument in assert methods to say something about what the assertion failure means.
 
 ### General JS Test Tips
