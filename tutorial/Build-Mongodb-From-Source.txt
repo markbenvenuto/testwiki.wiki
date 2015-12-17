@@ -179,10 +179,6 @@ all the intricacies of SCons, here are some flags to get you started:
 
 The following table lists some SCons aliases that are helpful with testing:
 
-.. list-table::
-   :widths: 15 45
-   :header-rows: 1
-
    * - Alias
      - Effect
 

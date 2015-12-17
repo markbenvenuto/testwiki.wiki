@@ -103,6 +103,17 @@ Building can take a while, depending on which targets you are building and the c
 
 The following table lists some SCons aliases that are helpful with testing:
 
+
+Alias|  Effect
+--|--
+all|  Builds everything (core and all tests)
+dbtest|  Builds the `dbtest` program.
+lint|  Runs the code linter
+msi|  Builds the Windows MSI installer.
+core|  Builds mongod, mongos, and the mongo shell.
+install|  Installs to the directory used with the `--prefix` option, or to `/usr/local` if no `--prefix` was specified.
+unittests|  Builds the unit tests. The preferred way to run the unit tests is either with resmoke.py &lt;test-using-resmoke&gt; or by running the unit test executables. For examples, see run-unit-tests.
+
 Windows Specific Instructions
 -----------------------------
 
