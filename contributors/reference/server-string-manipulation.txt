@@ -6,12 +6,12 @@ Server String Manipulation
 
 .. default-domain:: mongodb
 
-For string manipulation, use the :file:`util/mongoutils/str.h` library.
+For string manipulation, use the `util/mongoutils/str.h` library.
 
 ``str.h``
 ---------
 
-:file:`util/mongoutils/str.h` provides string helper functions for each
+`util/mongoutils/str.h` provides string helper functions for each
 manipulation.
 
 ``str::stream()`` is quite useful for assembling strings inline:
@@ -35,4 +35,4 @@ manipulation.
    */
    class StringData {
 
-See also :file:`bson/stringdata.h`.
+See also `bson/stringdata.h`.

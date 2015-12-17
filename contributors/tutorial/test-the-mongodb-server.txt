@@ -83,41 +83,41 @@ corresponding to the code path you're changing:
 Test Using ``resmoke.py``
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The ``buildscripts`` directory contains the file :file:`resmoke.py`.
-With :file:`resmoke.py`, you can run a subset of the tests in
-:file:`jstests/`.
+The ``buildscripts`` directory contains the file `resmoke.py`.
+With `resmoke.py`, you can run a subset of the tests in
+`jstests/`.
 
-For most test suites, :file:`resmoke.py` starts up an instance of
+For most test suites, `resmoke.py` starts up an instance of
 `mongod`, runs the tests, and then shuts down the
-`mongod`. You can run :file:`resmoke.py` while running other
-instances of `mongod` on the same machine; :file:`resmoke.py`
+`mongod`. You can run `resmoke.py` while running other
+instances of `mongod` on the same machine; `resmoke.py`
 will use ports in a configurable range for any `mongod` instances it
 starts and provide them with their own data directories.
 
 .. note::
 
-   - By default, :file:`resmoke.py` will use ports in the 20000+ range. If you
+   - By default, `resmoke.py` will use ports in the 20000+ range. If you
      have other programs running in that port range, the starting port is
-     configurable via the ``--basePort`` option to :file:`resmoke.py`
+     configurable via the ``--basePort`` option to `resmoke.py`
 
-   - By default, :file:`resmoke.py` will use a subdirectory of
-     :file:`/data/db` for the dbpath of any `mongod` processes
+   - By default, `resmoke.py` will use a subdirectory of
+     `/data/db` for the dbpath of any `mongod` processes
      it starts; this may interfere with other MongoDB instances you are
-     running. To change the directory in which :file:`resmoke.py` will
+     running. To change the directory in which `resmoke.py` will
      create databases, use ``--dbpathPrefix=/some/other/path``.
 
-You must run :file:`resmoke.py` from the top-level directory of a
+You must run `resmoke.py` from the top-level directory of a
 MongoDB source repository. At minimum, this directory must contain the
 `mongo` and `mongod` binaries. For certain tests, you
 will also need to build the tools (see
 :doc:`/contributors/tutorial/build-tools-from-source`) and the
 `mongos` binary, and put them in this directory as well.
 
-To run :file:`resmoke.py`, you need a recent version of `PyMongo
+To run `resmoke.py`, you need a recent version of `PyMongo
 <http://api.mongodb.org/python/current/installation.html>`_ and `PyYaml
 <http://pyyaml.org>`_.
 
-To see the possible options for :file:`resmoke.py`, run:
+To see the possible options for `resmoke.py`, run:
 
 .. code-block:: sh
 
@@ -132,7 +132,7 @@ To run specific tests, simply list them:
 You can specify as many files as you want.
 
 We have also defined test suite configurations in the
-:file:`buildscripts/resmokeconfig/suites` directory. To see which
+`buildscripts/resmokeconfig/suites` directory. To see which
 suites are available, run:
 
 .. code-block:: sh
@@ -169,7 +169,7 @@ option:
 
     Although running the tests in parallel can, in some cases,
     significantly decrease execution time, use with caution. When
-    :file:`resmoke.py` needs to start a `mongod` or any other
+    `resmoke.py` needs to start a `mongod` or any other
     MongoDB deployment, it will set up one per job, which can be
     resource intensive.
 
@@ -192,7 +192,7 @@ Compile C++ dbtests by calling from the root directory:
    scons dbtest
 
 This compiles the source for all dbtests into a single executable called
-``dbtest``. You can run all the dbtests in parallel by using :file:`resmoke.py`:
+``dbtest``. You can run all the dbtests in parallel by using `resmoke.py`:
 
 .. code-block:: sh
 
@@ -232,7 +232,7 @@ To run all new-style C++ unit tests:
 
       scons unittests
 
-#. Use :file:`resmoke.py` to run all of them. To decrease the execution
+#. Use `resmoke.py` to run all of them. To decrease the execution
    time, specify multiple jobs:
 
    .. code-block:: sh

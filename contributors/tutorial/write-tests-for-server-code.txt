@@ -185,7 +185,7 @@ tips to make satisfying this constraint easier:
   or the database (oplog, profiling, fsync)
 
 If the test cannot be run in parallel, add it to the blacklist in
-``skipTests`` in :file:`jstests/libs/parallelTester.js`.
+``skipTests`` in `jstests/libs/parallelTester.js`.
 
 A Note on Write Commands
 ~~~~~~~~~~~~~~~~~~~~~~~~

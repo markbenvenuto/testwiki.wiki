@@ -74,7 +74,7 @@ a child of that. The inheritance hierarchy resembles:
 
       - ``mongo::MsgAssertionException``
 
-See :file:`util/assert_util.h`.
+See `util/assert_util.h`.
 
 Generally, code in the server should be prepared to catch a
 ``DBException``. The code should also expect

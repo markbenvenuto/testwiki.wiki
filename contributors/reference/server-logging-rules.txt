@@ -11,7 +11,7 @@ Basic Rules
 
 - ``cout``/``cerr`` should never be used
 
-- Include :file:`mongo/util/log.h` to use the ``LOG()`` helper macro
+- Include `mongo/util/log.h` to use the ``LOG()`` helper macro
 
 - Declare a log component *before* the first ``#include`` statement in
   a ``.cpp`` file to assign a default log component to log messages.

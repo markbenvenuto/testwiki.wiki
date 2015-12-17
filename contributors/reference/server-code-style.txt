@@ -94,7 +94,7 @@ Inlines
 Strings
 -------
 
-See :file:`util/mongoutils/str.h` and :file:`bson/stringdata.h`
+See `util/mongoutils/str.h` and `bson/stringdata.h`
 
 - Use
 
@@ -254,9 +254,9 @@ constructors that take a single parameter.
 For ``cpp`` Files
 -----------------
 
-- Include :file:`mongo/platform/basic.h` first. blank line.
+- Include `mongo/platform/basic.h` first. blank line.
 
-- Include your :file:`.h` file next, if applicable. blank line.
+- Include your `.h` file next, if applicable. blank line.
 
 - Include third party headers next, sorted. blank line.
 
@@ -290,7 +290,7 @@ For ``h`` files
   headers. Only include things that are directly used in the header
   itself.
   
-- Do not include :file:`platform/basic.h` in a header; assume that all source 
+- Do not include `platform/basic.h` in a header; assume that all source 
   files will include it prior to including the header.
 
 File Names
@@ -300,9 +300,9 @@ File Names
   the class. Insert ``_`` in place of a capital letter. Do not use capital
   letters in filenames. For example:
 
-  - ClassyClass's definition goes in :file:`classy_class.h`.
+  - ClassyClass's definition goes in `classy_class.h`.
 
-  - ClassyClass's member function implementations go in :file:`classy_class.cpp`.
+  - ClassyClass's member function implementations go in `classy_class.cpp`.
 
 - Do not be afraid to make another file, even if it is small.
   This is preferable to inserting your new class into a preexisting
