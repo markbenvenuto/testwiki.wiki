@@ -4,8 +4,6 @@
 Server Memory Management
 ========================
 
-.. default-domain:: mongodb
-
 - Avoid using bare pointers for dynamically allocated objects. Prefer
   ``std::unique_ptr``, ``std::shared_ptr``, or another RAII class such as ``BSONObj``.
 

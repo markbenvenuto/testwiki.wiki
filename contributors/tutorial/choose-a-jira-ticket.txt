@@ -4,8 +4,6 @@
 Choose A JIRA Ticket
 ====================
 
-.. default-domain:: mongodb
-
 JIRA is the system we use to track feature requests, bug reports and
 other requested work. Each project has an associated JIRA project:
 

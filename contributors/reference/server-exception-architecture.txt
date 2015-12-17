@@ -4,8 +4,6 @@
 Server Exception Architecture
 =============================
 
-.. default-domain:: mongodb
-
 MongoDB code uses the following types of assertions that are available
 for use:
 

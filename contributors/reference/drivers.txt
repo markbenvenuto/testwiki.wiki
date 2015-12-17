@@ -2,8 +2,6 @@
 Official MongoDB Drivers
 ========================
 
-.. default-domain:: mongodb
-
 MongoDB, Inc. officially supports the following driver projects.These
 projects are open-source and open to your contributions.
 

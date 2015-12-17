@@ -4,8 +4,6 @@
 Choose a Project
 ================
 
-.. default-domain:: mongodb
-
 MongoDB, Inc. officially supports the following projects: the core
 MongoDB database (commonly referred to as the server or the kernel),
 ten drivers, and a MongoDB-Hadoop connector. These projects are

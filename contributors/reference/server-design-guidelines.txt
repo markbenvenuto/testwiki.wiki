@@ -4,8 +4,6 @@
 Server Design Guidelines
 ========================
 
-.. default-domain:: mongodb
-
 Class Design Guidelines
 -----------------------
 

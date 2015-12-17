@@ -2,8 +2,6 @@
 Miscellaneous Resources
 =======================
 
-.. default-domain:: mongodb
-
 Forums
 ------
 

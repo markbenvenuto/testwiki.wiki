@@ -4,8 +4,6 @@
 Test the MongoDB Server
 =======================
 
-.. default-domain:: mongodb
-
 As you work, you should periodically run the existing test suites to
 ensure that you have not unintentionally broken anything. If you intend
 to make a change that will break an existing test, update the test

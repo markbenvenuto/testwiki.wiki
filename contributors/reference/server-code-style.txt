@@ -4,8 +4,6 @@
 Server Code Style
 =================
 
-.. default-domain:: mongodb
-
 Basics
 ------
 
