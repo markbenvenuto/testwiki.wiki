@@ -27,7 +27,7 @@ Before you submit your changes, add yourself to the contributors list. Most proj
 > git pull --rebase upstream master
 > ```
 >
-> The operation "replays" your work on top of the commits that have happened since you began. For more information, see [](http://git-scm.com/book/en/Git-Branching-Rebasing).
+> The operation "replays" your work on top of the commits that have happened since you began. For more information, see [Git Branching](http://git-scm.com/book/en/Git-Branching-Rebasing).
 >
 > #### Step 3: Resolve any conflicts that may occur during rebase.
 >
@@ -99,7 +99,7 @@ If you have multiple commits, squash your commits into a single commit.
 > git push -u origin <BRANCH-NAME>
 > ```
 >
-> For more information on pushing to your fork, see [](http://stackoverflow.com/questions/2765421/how-to-push-a-new-local-branch-to-remote-repo-and-track-it-too).
+> For more information on pushing to your fork, see [Stackoverflow](http://stackoverflow.com/questions/2765421/how-to-push-a-new-local-branch-to-remote-repo-and-track-it-too).
 >
 > #### Step 3: Go to your repository.
 >

@@ -193,7 +193,7 @@ Dynamic operators generate random strings, random ints, etc but don't work in se
 
 More info:
 
--   [](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test1.js)
--   [](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test2.js)
--   [](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test3.js)
+-   [Bench Test 1](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test1.js)
+-   [Bench Test 2](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test2.js)
+-   [Bench Test 3](http://github.com/mongodb/mongo/blob/master/jstests/core/bench_test3.js)
 
