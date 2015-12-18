@@ -8,8 +8,8 @@
 * [Building the Tools](Build-Tools-From-Source)
 
 **Testing**
-* [Testing the Server](Test-The-Mongodb-Server)
-* [Testing the Server](Write-Tests-For-Server-Code.md)
+* [Running Tests](Test-The-Mongodb-Server)
+* [Writing Tests](Write-Tests-For-Server-Code)
 * [JavaScript Benchmarking Harness](Js-Benchmarking-Harness)
 
 **Code Style**
