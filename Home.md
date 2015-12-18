@@ -6,10 +6,15 @@ The MongoDB Server is written in C++ with an extensive suite of tests in JavaScr
 
 To get started with making your first contribution, see [choosing a project](Choose-A-Project). After that, we have guides on the code format and style guidelines we use in the server. Once you finish writing your code, we have documentation to help you test and verify your change.
 
-## Other Resources for help with MongoDB
-### Documentation
-  http://www.mongodb.org/
-### Mailing Lists and IRC
-  http://dochub.mongodb.org/core/community
-### MongoDB University
-  http://university.mongodb.com/  
+### Other Resources for help with MongoDB
+**Documentation**
+
+http://docs.mongodb.org/
+
+**Mailing Lists and IRC**
+
+http://dochub.mongodb.org/core/community
+
+**MongoDB University**
+
+http://university.mongodb.com/  
