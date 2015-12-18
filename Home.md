@@ -9,12 +9,12 @@ To get started with making your first contribution, see [choosing a project](Cho
 ### Other Resources for help with MongoDB
 **Documentation**
 
-http://docs.mongodb.org/
+https://docs.mongodb.org/
 
 **Mailing Lists and IRC**
 
-http://www.mongodb.org/community
+https://www.mongodb.org/community
 
 **MongoDB University**
 
-http://university.mongodb.com/  
+https://university.mongodb.com/  
