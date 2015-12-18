@@ -9,9 +9,9 @@ To contribute to a MongoDB project, you should create a fork of the project repo
 >
 > Go to the url of the repository you want to fork and fork the repo.
 
-![Fork your own copy of the repo by clicking the Fork link.](/figures/github-fork-repo.png)
+![Fork your own copy of the repo by clicking the Fork link.](github-fork-repo.png)
 
-![image](/figures/github-clone-url.png)
+![image](github-clone-url.png)
 
 Now that you're set up with git, it's time to begin making your changes.
 
