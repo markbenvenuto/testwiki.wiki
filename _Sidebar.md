@@ -1,7 +1,5 @@
 **Getting started to Contributing**
 * [Submit Bug Reports](Submit-Bug-Reports)
-* [Drivers](Drivers)
-* [Official Drivers](Official-Drivers)
 * [List of MongoDB supported projects](Choose-A-Project)
 * [Choose a JIRA Ticket](Choose-A-Jira-Ticket)
 * [Github 101: Set up a Fork](Set-Up-A-Github-Fork)
@@ -15,14 +13,13 @@
 * [JavaScript Benchmarking Harness](Js-Benchmarking-Harness)
 
 **Code Style Guide**
-* [Durability Internals](Durability-Internals)
-* [Parsing Stack Traces](Parsing-Stack-Traces)
-* [Resources For Contributors](Resources-For-Contributors)
-* [Server Code Style](Server-Code-Style)
-* [Server Design Guidelines](Server-Design-Guidelines)
-* [Server Exception Architecture](Server-Exception-Architecture)
-* [Server Logging Rules](Server-Logging-Rules)
-* [Server Memory Management](Server-Memory-Management)
-* [Server String Manipulation](Server-String-Manipulation)
+* [Code Style](Server-Code-Style)
+* [Design Guidelines](Server-Design-Guidelines)
 * [Style Guidelines](Style-Guidelines)
 
+**Server Internals**
+* [Exception Architecture](Server-Exception-Architecture)
+* [Logging Rules](Server-Logging-Rules)
+* [Memory Management](Server-Memory-Management)
+* [Parsing Stack Traces](Parsing-Stack-Traces)
+* [String Manipulation](Server-String-Manipulation)
